@@ -2,7 +2,7 @@
 
 Our real estate and property data API provides access to **150+ million** property records, owner details, home value and rent estimates, comparable properties, active sale and rental listings, as well as aggregate real estate market data.
 
-We provide nationwide coverage for most residential properties and select commercial property types in the United States, as well as sale and rental market data coverage for most US zip codes and cities.
+We provide nationwide coverage for most residential properties and select commercial property types in the United States, as well as sale and rental market data coverage across 36,000+ US zip codes.
 
 You can use our API and property data to power and enrich your real estate applications, SaaS projects, CRM systems, internal operations, or business workflows.
 
