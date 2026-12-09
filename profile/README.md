@@ -36,9 +36,9 @@ You can read [this step-by-step guide](https://developers.rentcast.io/reference/
 
 We provide many integration options for connecting our API and data to your apps, AI tools, and workflows:
 
-- [Zapier Integration](https://zapier.com/apps/rentcast/integrations): connect RentCast to 9,000+ other apps and automation workflows
 - [AI Tools and MCP](https://developers.rentcast.io/reference/ai-tools): connect AI assistants, agents, and code editors to our API via our MCP server and other tools
-- [Other Integrations](https://developers.rentcast.io/reference/integrations): explore options for connecting our API to CRM systems, spreadsheets, and no-code platforms
+- [Zapier Integration](https://zapier.com/apps/rentcast/integrations): connect RentCast to 10,000+ other apps and automation workflows
+- [Other Integrations](https://developers.rentcast.io/reference/integrations): explore options for connecting our API to CRM systems, spreadsheets, AI app builders, and no-code platforms
 
 &nbsp;
 
